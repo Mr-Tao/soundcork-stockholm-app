@@ -1,0 +1,14 @@
+diff --git a/stockholm/js/discovery_controller.js b/stockholm/js/discovery_controller.js
+--- a/stockholm/js/discovery_controller.js
++++ b/stockholm/js/discovery_controller.js
+@@ -359,8 +359,8 @@ function DiscoveryController() {
+       funcObj.devCon.clearMargeOrderArr(),
+       t.each(function (t) {
+         ((n[t] = new Device(null, $(this).attr("deviceid"))),
+-          (n[t].name = $(this).find("name").text()),
+-          (n[t].ip = $(this).find("ipaddress").text() || null),
++          (n[t].name = $(this).children("name").first().text()),
++          (n[t].ip = $(this).children("ipaddress").first().text() || null),
+           (n[t].aID = e),
+           (n[t].own = !0),
+           (n[t].origin = "marge"),

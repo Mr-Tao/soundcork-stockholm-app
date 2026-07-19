@@ -1,0 +1,11 @@
+diff --git a/stockholm/js/login.js b/stockholm/js/login.js
+--- a/stockholm/js/login.js
++++ b/stockholm/js/login.js
+@@ -81,6 +81,7 @@ function Login() {
+       params: { name: "startupPage", value: "index.html" },
+     }),
+       funcObj.groupCon.groupFrameController.fetchFrameGroups(),
++      funcObj.groupCon.groupCloudController.fetchCloudGroups(),
+       accOverrideObj.bypassMode
+         ? (funcObj.tips.setTipsEnabled(!1),
+           !isAndroid && !isQT && !isIOS && n
